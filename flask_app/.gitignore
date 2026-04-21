@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.Python
+venv/
+.venv/
+.env
+*.log
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Generated chart images (keep folder via .gitkeep)
+static/charts/*.png
